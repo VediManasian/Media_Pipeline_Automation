@@ -48,6 +48,20 @@ python main.py --baselight examples/baselight.txt --xytech examples/xytech.txt -
 
 The video workflow performs real Vimeo uploads.
 
+## Usage
+
+Example Baselight Data:
+
+![Example Baselight Data Text](Sample%20Work/Baselight.png)
+
+Example XyTech Data:
+
+![Example XyTech Data Text](Sample%20Work/XyTech.png)
+
+Example Partial Processed Result:
+
+![Example Processed CSV](Sample%20Work/Result.png)
+
 ## Testing
 
 ```powershell
