@@ -59,6 +59,12 @@ timecode conversion, and mocked Vimeo upload success and failure.
 
 The mocked upload tests do not contact Vimeo.
 
+![Test Result #1](Sample%20UnitTest%20Results/1.png)
+
+![Test Result #2](Sample%20UnitTest%20Results/2.png)
+
+![Test Result #3](Sample%20UnitTest%20Results/3.png)
+
 ## Current limitations
 
 - Timecode calculations assume 24 fps.
